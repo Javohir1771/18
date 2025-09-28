@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-green-800"></body>
+<div class="max-w-[500px] mx-auto mt-36 p-12 text-center bg-white rounded-2xl">
+    <h1 class="text-2xl font-bold mb-4 text-center">Currency Convertor</h1>
+
+    <input id="rate" type="number" placeholder="Enter your sum"
+        class="pl-4 border rounded-xl py-1 border-gray-400 w-full">
+
+    <div class="flex mt-12 justify-evenly">
+        <div>
+            <p>From</p>
+            <select class="border rounded-md py-1 px-2 border-gray-400" id="from">
+            </select>
+        </div>
+        <div>
+            <p>To</p>
+            <select class="border rounded-md py-1 px-2 border-gray-400" id="to">
+            </select>
+        </div>
+    </div>
+
+    <h2 class="font-bold text-2xl mt-12">Result: <span id="result"></span></h2>
+
+    <button id="btn" class="bg-black py-2 px-4 text-white rounded-md mt-4">Get exchange rate</button>
+    <script src="./script.js"></script>
+</body>
+</html>
